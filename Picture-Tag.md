@@ -55,7 +55,7 @@
 {% else %}
 <img
   class="{{ class }}"
-  src="{{ image }}"
+  src="{{ image | media }}"
   alt="{{ alt }}"
   width="{{ width != 0 ? width }}"
   {{ attributes }}
