@@ -28,7 +28,7 @@
 } %}
 {% set height = height|default(0) %}
 {% set width = width|default(0) %}
-{% set ext = image.extension ? image.extension : (image | split('.') | last) %}
+{% set ext = image.extension ?: (image | split('.') | last) %}
 {% if image %}
 {% if ext in ['jpg','jpeg','png','gif'] %}
 <picture>
