@@ -18,6 +18,7 @@
  #   class      // string
  #   alt        // string
  #   attributes // string
+ #   responsive // array
  #
  #}
 {% set options = {
@@ -32,6 +33,20 @@
 {% if image %}
 {% if ext in ['jpg','jpeg','png','gif'] %}
 <picture>
+  {% for size in responsive %}
+  <source
+    srcset="{{ image | smart_resize(size.width, size.height, options|merge({ 'extension': 'webp' })) }} 1x,
+            {{ image | smart_resize((size.width * 2), (size.height * 2), options|merge({ 'extension': 'webp' })) }} 2x"
+    type="image/webp"
+    media="{{ size.media }}"
+  >
+  <source
+    srcset="{{ image | smart_resize(size.width, size.height, options) }} 1x,
+            {{ image | smart_resize((size.width * 2), (size.height * 2), options) }} 2x"
+    type="image/{{ ext == 'jpg' ? 'jpeg' : ext }}"
+    media="{{ size.media }}"
+  >
+  {% endfor %}
   <source
     srcset="{{ image | smart_resize(width, height, options|merge({ 'extension': 'webp' })) }} 1x,
             {{ image | smart_resize((width * 2), (height * 2), options|merge({ 'extension': 'webp' })) }} 2x"
@@ -76,5 +91,43 @@
   mode="crop"
   alt=item.title
   class="custom-class"
+%}
+```
+
+Responsive sizes:
+```
+{%
+  partial 'picture-tag'
+  image=item.image
+  width=1920
+  alt=item.title
+  class="custom-class"
+  responsive=[
+    {
+      media: '(max-width: 575px)',
+      width: 576,
+      height: 0,
+    },
+    {
+      media: '(min-width: 576px) and (max-width: 767px)',
+      width: 768,
+      height: 0,
+    },
+    {
+      media: '(min-width: 768px) and (max-width: 991px)',
+      width: 992,
+      height: 0,
+    },
+    {
+      media: '(min-width: 992px) and (max-width: 1199px)',
+      width: 1200,
+      height: 0,
+    },
+    {
+      media: '(min-width: 1200px)',
+      width: 1920,
+      height: 0,
+    }
+  ]
 %}
 ```
