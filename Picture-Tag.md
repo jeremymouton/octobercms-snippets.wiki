@@ -14,22 +14,24 @@
  #   upscale    // bool (false)
  #   mode       // string ("auto")
  #   flatten    // bool (false)
+ #   background // array ([0,0,0])
  #   quality    // int (95)
  #   class      // string
  #   alt        // string
  #   attributes // string
  #   responsive // array
- #
  #}
 {% set options = {
   'upscale': upscale ?: false,
   'mode': mode ?: 'auto',
   'flatten': flatten ?: false,
+  'background': background ?: [0,0,0],
   'quality': quality ?: 95,
 } %}
-{% set height = height|default(0) %}
 {% set width = width|default(0) %}
+{% set height = height|default(0) %}
 {% set ext = image.extension ?: (image | split('.') | last) %}
+
 {% if image %}
 {% if ext in ['jpg','jpeg','png','gif'] %}
 <picture>
