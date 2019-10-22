@@ -1,7 +1,7 @@
 # Button
 partials/snippets/button.htm
 
-```
+```twig
 description = "Button component"
 
 [viewBag]
