@@ -13,7 +13,7 @@ Displays the parent's subpages if none are found for the current page.
 {% if children %}
 <ul>
   {% for child in children %}
-  <li class="{{ child.url == this.page.url ? 'is-active' : null }}">
+  <li class="{{ child.url == this.page.url ? 'is-active' }}">
     <a href="{{ child.url }}">{{ child.title }}</a>
   </li>
   {% endfor %}
