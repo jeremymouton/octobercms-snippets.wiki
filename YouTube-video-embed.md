@@ -1,9 +1,9 @@
 ```
-description = "Youtube embed component"
+description = "YouTube embed component"
 
 [viewBag]
 snippetCode = "youtube-embed"
-snippetName = "Youtube Embed"
+snippetName = "YouTube Embed"
 snippetProperties[embed][title] = "Youtube Video ID"
 snippetProperties[embed][type] = "string"
 snippetProperties[embed][description] = 'Use the video ID instead of the Youtube URL. To find the video ID: Right click the embedded video player to present a menu, Select the "Stats for nerds" option in the menu, Note the "Video ID" property.'
