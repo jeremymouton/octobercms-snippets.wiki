@@ -2,7 +2,7 @@
 description = "Youtube embed component"
 
 [viewBag]
-snippetCode = "youtube_embed"
+snippetCode = "youtube-embed"
 snippetName = "Youtube Embed"
 snippetProperties[embed][title] = "Youtube Video ID"
 snippetProperties[embed][type] = "string"
