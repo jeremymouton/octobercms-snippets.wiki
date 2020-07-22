@@ -3,6 +3,7 @@ Welcome to the octobercms-snippets wiki!
 # Snippets
 
 - [Button](https://github.com/jeremymouton/octobercms-snippets/wiki/Button)
+- [YouTube video embed](https://github.com/jeremymouton/octobercms-snippets/wiki/YouTube-video-embed)
 
 # Partials
 
