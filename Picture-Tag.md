@@ -107,6 +107,7 @@ Responsive sizes:
   responsive=[
     {
       media: '(max-width: 575px)',
+      image: item.image_mobile ?: item.image,
       width: 576,
       height: 647,
       options: {
