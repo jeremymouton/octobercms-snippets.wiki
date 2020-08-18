@@ -37,14 +37,14 @@
 <picture>
   {% for size in responsive %}
   <source
-    srcset="{{ image | smart_resize(size.width, size.height, (size.options ?: options)|merge({ 'extension': 'webp' })) }} 1x,
-            {{ image | smart_resize((size.width * 2), (size.height * 2), (size.options ?: options)|merge({ 'extension': 'webp' })) }} 2x"
+    srcset="{{ (size.image ?: image) | smart_resize(size.width, size.height, (size.options ?: options)|merge({ 'extension': 'webp' })) }} 1x,
+            {{ (size.image ?: image) | smart_resize((size.width * 2), (size.height * 2), (size.options ?: options)|merge({ 'extension': 'webp' })) }} 2x"
     type="image/webp"
     media="{{ size.media }}"
   >
   <source
-    srcset="{{ image | smart_resize(size.width, size.height, options) }} 1x,
-            {{ image | smart_resize((size.width * 2), (size.height * 2), (size.options ?: options)) }} 2x"
+    srcset="{{ (size.image ?: image) | smart_resize(size.width, size.height, options) }} 1x,
+            {{ (size.image ?: image) | smart_resize((size.width * 2), (size.height * 2), (size.options ?: options)) }} 2x"
     type="image/{{ ext == 'jpg' ? 'jpeg' : ext }}"
     media="{{ size.media }}"
   >
