@@ -1,0 +1,18 @@
+# Google Map
+partials/snippets/google-map.htm
+
+```
+description = "Google Map component"
+
+[viewBag]
+snippetCode = "google-map"
+snippetName = "Google Map"
+snippetProperties[address][title] = "Address"
+snippetProperties[address][type] = "string"
+snippetProperties[address][default] = ""
+snippetProperties[address][options][] = ""
+==
+<div class="embed-container">
+  <iframe src="https://maps.google.com/maps?q={{ address | url_encode }}&output=embed" width="600" height="450" frameborder="0" allowfullscreen></iframe>
+</div>
+```
