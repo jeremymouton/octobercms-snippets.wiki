@@ -1,5 +1,6 @@
-# Google Map
-partials/snippets/google-map.htm
+Renders a Google Map embed.
+
+`partials/snippets/google-map.htm`
 
 ```
 description = "Google Map component"
