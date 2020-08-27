@@ -1,3 +1,7 @@
+Renders a YouTube video embed based on the video ID.
+
+`partials/snippets/youtube-embed.htm`
+
 ```
 description = "YouTube embed component"
 
