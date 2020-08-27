@@ -45,9 +45,13 @@ snippetProperties[attributes][options][] = ""
 ==
 <p class="{{ align != 'auto' ? ('u-align-' ~ align) }}">
   <a
-    class="button button--{{ type }} {{ (size and size != 'default') ? ('button--' ~ size) : null }}"
+    class="
+      button
+      {{ (type and type != 'default') ? ('button--' ~ type) }}
+      {{ (size and size != 'default') ? ('button--' ~ size) }}
+    "
     href="{{ url }}"
-    {{ isExternal ? 'target="_blank"' : null }}
+    {{ isExternal ? 'target="_blank"' }}
     {{ html_clean(attributes) }}
   >
     {{ label | raw }}
