@@ -50,7 +50,7 @@ snippetProperties[attributes][options][] = ""
     {{ isExternal ? 'target="_blank"' : null }}
     {{ html_clean(attributes) }}
   >
-    {{ label }}
+    {{ label | raw }}
   </a>
 </p>
 ```
