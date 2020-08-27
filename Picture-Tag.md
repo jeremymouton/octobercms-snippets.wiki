@@ -1,11 +1,11 @@
-## Picture Tag
+Renders a picture tag with webp support and responsive options. Depends on the [Smart Image Resizer plugin](https://github.com/aspendigital/oc-resizer-plugin).
 
 `partials/picture-tag.htm`
 
 ```twig
 {#
  # Renders a picture tag with webp and retina image support
- # Depends on the Smart Resizer plugin https://github.com/aspendigital/oc-resizer-plugin
+ # Depends on the Smart Image Resizer plugin https://github.com/aspendigital/oc-resizer-plugin
  #
  # Options:
  #   image      // string !required
