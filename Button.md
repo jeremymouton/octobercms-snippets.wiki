@@ -1,5 +1,6 @@
-# Button
-partials/snippets/button.htm
+Renders a button.
+
+`partials/snippets/button.htm`
 
 ```twig
 description = "Button component"
