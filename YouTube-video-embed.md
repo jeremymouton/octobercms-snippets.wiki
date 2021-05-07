@@ -1,3 +1,4 @@
+```
 description = "YouTube video component"
 
 [viewBag]
@@ -70,3 +71,4 @@ snippetProperties[hideRecommended][options][] = ""
   }
 </script>
 {% endput %}
+```
